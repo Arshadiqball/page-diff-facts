@@ -1,0 +1,14 @@
+{
+  "page_a": "We compute the total from the lines.",
+  "page_b": "Users type the total.",
+  "facts": [
+    {
+      "side": "a",
+      "text": "compute the total from the lines"
+    },
+    {
+      "side": "b",
+      "text": "type the total"
+    }
+  ]
+}
